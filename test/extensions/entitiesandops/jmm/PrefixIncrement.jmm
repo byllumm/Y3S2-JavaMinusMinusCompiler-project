@@ -1,0 +1,10 @@
+package extensions.entitiesandops.jmm;
+
+class PrefixIncrement {
+    public int method() {
+        int i;
+        i = 0;
+        ++i;
+        return i;
+    }
+}

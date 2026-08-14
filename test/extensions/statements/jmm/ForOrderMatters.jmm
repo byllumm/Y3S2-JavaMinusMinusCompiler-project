@@ -1,0 +1,17 @@
+package extensions.statements.jmm;
+
+class ForOrderMatters {
+
+    public int method() {
+        int i;
+        int res;
+
+        res = 0;
+
+        for (i = 0; i < 3; i = i + 1) {
+            res = res * 10 + i;
+        }
+
+        return res;
+    }
+}

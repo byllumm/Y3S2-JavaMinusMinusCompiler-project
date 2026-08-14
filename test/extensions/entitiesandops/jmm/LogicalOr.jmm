@@ -1,0 +1,9 @@
+package extensions.entitiesandops.jmm;
+
+class LogicalOr {
+    public boolean method(boolean a, boolean b) {
+        boolean result;
+        result = a || b;
+        return result;
+    }
+}

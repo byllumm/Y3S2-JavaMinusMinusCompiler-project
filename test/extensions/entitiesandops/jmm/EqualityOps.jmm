@@ -1,0 +1,13 @@
+package extensions.entitiesandops.jmm;
+
+class EqualityOps {
+    public boolean method(int a, int b) {
+        boolean res1;
+        boolean res2;
+
+        res1 = a == b;
+        res2 = a != b;
+
+        return res1 || res2;
+    }
+}

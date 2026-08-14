@@ -1,0 +1,15 @@
+package extensions.entitiesandops.jmm;
+
+class RelationalOps {
+    public boolean method(int a, int b) {
+        boolean res1;
+        boolean res2;
+        boolean res3;
+
+        res1 = a >= b;
+        res2 = a <= b;
+        res3 = a > b;
+
+        return res1 || res2 || res3;
+    }
+}

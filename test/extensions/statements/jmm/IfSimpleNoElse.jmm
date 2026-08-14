@@ -1,0 +1,15 @@
+package extensions.statements.jmm;
+
+class IfSimpleNoElse {
+
+    public int method(boolean a) {
+        int res;
+        res = 0;
+
+        if (a) {
+            res = 1;
+        }
+
+        return res;
+    }
+}

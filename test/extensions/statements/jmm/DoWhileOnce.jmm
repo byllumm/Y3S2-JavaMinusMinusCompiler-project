@@ -1,0 +1,14 @@
+package extensions.statements.jmm;
+
+class DoWhileOnce {
+    public int method() {
+        int i;
+        i = 0;
+
+        do {
+            i = i + 1;
+        } while (false);
+
+        return i;
+    }
+}

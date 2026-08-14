@@ -1,0 +1,11 @@
+package extensions.statements.jmm;
+
+class IfNoElseEarlyReturn {
+
+    public int method(boolean a) {
+        if (a) {
+            return 1;
+        }
+        return 0;
+    }
+}

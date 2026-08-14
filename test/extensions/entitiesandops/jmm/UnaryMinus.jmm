@@ -1,0 +1,11 @@
+package extensions.entitiesandops.jmm;
+
+class UnaryMinus {
+    public int method() {
+        int i;
+        int j;
+        i = 5;
+        j = -i;
+        return j;
+    }
+}

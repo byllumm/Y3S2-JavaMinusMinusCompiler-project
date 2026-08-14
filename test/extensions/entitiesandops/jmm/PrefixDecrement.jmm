@@ -1,0 +1,10 @@
+package extensions.entitiesandops.jmm;
+
+class PrefixDecrement {
+    public int method() {
+        int i;
+        i = 10;
+        --i;
+        return i;
+    }
+}
